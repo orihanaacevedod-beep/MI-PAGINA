@@ -1,0 +1,140 @@
+body {
+  background: linear-gradient(135deg, #eef7ff, #dbeeff);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAV GLASS */
+.glass {
+  background: rgba(207, 233, 255, 0.6) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  color: #2a6f97 !important;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* FOTO PERFIL */
+.perfil-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.perfil-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #90caf9;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.perfil-img:hover {
+  transform: scale(1.1);
+}
+
+/* TITULOS */
+h1, h2 {
+  color: #2a6f97;
+}
+
+/* SECCIONES */
+.section {
+  padding: 80px 20px;
+}
+
+/* CARDS */
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  color: white;
+  width: 100%;
+  padding: 10px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+/* GALERIA */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* TARJETAS SUEÑOS */
+.dream-img-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.dream-img-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  transition: 0.3s;
+}
+
+/* CARRUSEL VIAJAR */
+#carouselViajar img {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* FRASE */
+.frase {
+  color: #2a6f97;
+  font-style: italic;
+}
+
+/* FOOTER */
+footer {
+  background: #cfe9ff;
+  padding: 20px;
+  color: #2a6f97;
+}
